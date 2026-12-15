@@ -1,0 +1,15 @@
+{
+  "empresa": "TechWorld",
+  "empleados": [
+    {
+      "id": 1,
+      "nombre": "Ana",
+      "direccion": {"ciudad": "Madrid", "codigo_postal": "28001"}
+    },
+    {
+      "id": 2,
+      "nombre": "Luis",
+      "direccion": {"ciudad": "Sevilla", "codigo_postal": "41002"}
+    }
+  ]
+}
